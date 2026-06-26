@@ -1,0 +1,15 @@
+services:
+
+  flask-app:
+
+    build: .
+
+    container_name: student-management-container
+
+    ports:
+      - "5000:5000"
+
+    volumes:
+      - ./backend:/app/backend
+
+    restart: always

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="app-sidebar">
+        <div class="logo">EduManage</div>
+        <div class="profile-card">
+            <div class="d-flex align-items-center gap-3">
+                <div class="profile-photo bg-white d-flex align-items-center justify-content-center text-primary">AS</div>
+                <div>
+                    <div class="text-white fw-bold">Arjun Sharma</div>
+                    <small class="text-slate-300">STU2024001</small>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/student-profile" class="active">Student Profile</a>
+            <a href="/attendance">Attendance</a>
+            <a href="/personal-details">Personal Details</a>
+            <a href="/marks">Marks</a>
+            <a href="/students">Registered Students</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h1>Student Profile</h1>
+            <p class="text-muted">View personal, academic, and contact information in one place.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="info-card text-center">
+                    <div class="profile-photo bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3 fs-2">{{ username[0] | upper }}</div>
+                    <h4>{{ username }}</h4>
+                    <p class="text-muted">STU2024001</p>
+                    <p class="mb-1"><strong>Department</strong><br>Computer Science Engineering</p>
+                    <p class="mb-1"><strong>Year</strong><br>3rd Year</p>
+                    <p class="mb-0"><strong>Section</strong><br>A</p>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="info-card">
+                    <h4>Academic Information</h4>
+                    <div class="row mt-3">
+                        <div class="col-md-6 mb-3"><strong>Program</strong><p class="mb-0">B.Tech – Computer Science Engineering</p></div>
+                        <div class="col-md-6 mb-3"><strong>Semester</strong><p class="mb-0">5th Semester</p></div>
+                        <div class="col-md-6 mb-3"><strong>Admission Date</strong><p class="mb-0">01 August 2021</p></div>
+                    </div>
+                </div>
+                <div class="info-card mt-4">
+                    <h4>Contact Information</h4>
+                    <div class="row mt-3">
+                        <div class="col-sm-6 mb-3"><strong>Email</strong><p class="mb-0">arjun.sharma@university.edu</p></div>
+                        <div class="col-sm-6 mb-3"><strong>Phone</strong><p class="mb-0">+91 98765 43210</p></div>
+                        <div class="col-sm-12"><strong>City</strong><p class="mb-0">Gurgaon, Haryana</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+</body>
+</html>
